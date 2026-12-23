@@ -1,0 +1,15 @@
+HOW TO DEPLOY TO GITHUB (DikshantArunSable/DikshantArunSable)
+==============================================================
+1. Extract this ZIP.
+2. Upload ALL files & folders inside (README.md, index.html, style.css, assets/, .github/)
+   to the root of your repo: https://github.com/DikshantArunSable/DikshantArunSable
+3. Go to Repo Settings -> Actions -> General -> Workflow permissions
+   and select "Read and write permissions", then click Save.
+4. Go to the "Actions" tab -> "Generate Contribution Snake" -> "Run workflow".
+   This creates the animated snake SVGs on the "output" branch.
+5. Go to GitHub Profile Settings -> Profile picture and upload assets/avatar.jpg
+   so your circular avatar matches the hero banner.
+6. Update your GitHub Bio to:
+   IT & Database Admin @ Wipro | Frontend Dev | Founder @ Graphiti Works
+   Location: Mumbai, India
+   Website: https://dikshantarunsable.github.io/My-Portfolio/
